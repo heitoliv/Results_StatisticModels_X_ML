@@ -1,0 +1,3 @@
+dataset,test_pairs,test_up_count,test_not_up_count,test_flat_count,test_up_percent,test_not_up_percent,test_majority_class,test_majority_percent,train_majority_class_for_trivial,trivial_directional_ad_percent
+ETTh1,3483,1585,1898,280,45.50674705713465,54.49325294286535,not_up,54.49325294286535,not_up,54.49325294286535
+ETTh2,3483,1113,2370,434,31.955211024978468,68.04478897502153,not_up,68.04478897502153,not_up,68.04478897502153

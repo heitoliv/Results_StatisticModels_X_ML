@@ -1,0 +1,167 @@
+{
+  "comparison": "ETTh2 SARIMA vs diversity_probe expressed, five-seed mean squared loss per timestamp",
+  "loss_difference": "SARIMA squared error minus mean of five evolved squared errors",
+  "null": "E[d_t] = 0",
+  "alternative_primary": "E[d_t] != 0 (two-sided)",
+  "positive_difference_means": "evolved has lower mean squared loss",
+  "variance_estimator": "Bartlett/Newey-West HAC: gamma_0 + 2 sum_{k=1}^L (1-k/(L+1)) gamma_k; gamma_k = T^-1 sum_{t=k+1}^T (d_t-dbar)(d_{t-k}-dbar)",
+  "primary_lag": 168,
+  "lag_rationale": "hourly data, one full week (168 hours) of dependence",
+  "small_sample_adjustment": "Harvey-Leybourne-Newbold factor sqrt((T+1-2h+h(h-1)/T)/T), h=1; t distribution with T-1 df",
+  "sarima_rmse": 0.7018485869596253,
+  "evolved_mean_of_seed_rmse": 0.696905965210196,
+  "evolved_pooled_mse_rmse": 0.6970664397590999,
+  "primary": {
+    "n": 3484,
+    "lag": 168,
+    "mean_loss_difference": 0.0066898175787958765,
+    "gamma_0": 0.46011718056586537,
+    "long_run_variance": 0.8834704536527309,
+    "standard_error": 0.015924175002130805,
+    "dm_unadjusted": 0.42010450010130607,
+    "hln_factor": 0.9998564764972874,
+    "statistic_hln": 0.4200442052319462,
+    "p_two_sided_t": 0.6744790704783967,
+    "p_one_sided_evolved_better_t": 0.33723953523919836
+  },
+  "sensitivity_lags": {
+    "24": {
+      "n": 3484,
+      "lag": 24,
+      "mean_loss_difference": 0.0066898175787958765,
+      "gamma_0": 0.46011718056586537,
+      "long_run_variance": 0.8378594047475509,
+      "standard_error": 0.015507668233417898,
+      "dm_unadjusted": 0.4313877159417046,
+      "hln_factor": 0.9998564764972874,
+      "statistic_hln": 0.43132580166568546,
+      "p_two_sided_t": 0.6662581862397926,
+      "p_one_sided_evolved_better_t": 0.3331290931198963
+    },
+    "336": {
+      "n": 3484,
+      "lag": 336,
+      "mean_loss_difference": 0.0066898175787958765,
+      "gamma_0": 0.46011718056586537,
+      "long_run_variance": 0.7489464722380842,
+      "standard_error": 0.014661767101358122,
+      "dm_unadjusted": 0.45627635008444495,
+      "hln_factor": 0.9998564764972874,
+      "statistic_hln": 0.4562108637044759,
+      "p_two_sided_t": 0.6482667982014118,
+      "p_one_sided_evolved_better_t": 0.3241333991007059
+    }
+  },
+  "per_seed_sensitivity": {
+    "42": {
+      "n": 3484,
+      "lag": 168,
+      "mean_loss_difference": 0.0177243992229025,
+      "gamma_0": 0.47014145465952295,
+      "long_run_variance": 0.6965374107721792,
+      "standard_error": 0.014139470639227323,
+      "dm_unadjusted": 1.2535405090576348,
+      "hln_factor": 0.9998564764972874,
+      "statistic_hln": 1.2533605965329826,
+      "p_two_sided_t": 0.21015863208245825,
+      "p_one_sided_evolved_better_t": 0.10507931604122912
+    },
+    "43": {
+      "n": 3484,
+      "lag": 168,
+      "mean_loss_difference": 0.024231063025179213,
+      "gamma_0": 0.5230493346290936,
+      "long_run_variance": 0.8238693132414743,
+      "standard_error": 0.01537765418869702,
+      "dm_unadjusted": 1.5757320803188357,
+      "hln_factor": 0.9998564764972874,
+      "statistic_hln": 1.5755059257313317,
+      "p_two_sided_t": 0.11523053077002793,
+      "p_one_sided_evolved_better_t": 0.057615265385013964
+    },
+    "44": {
+      "n": 3484,
+      "lag": 168,
+      "mean_loss_difference": 0.02864064920914994,
+      "gamma_0": 0.5151484370516628,
+      "long_run_variance": 0.9907186497673295,
+      "standard_error": 0.01686304877017485,
+      "dm_unadjusted": 1.6984265182109755,
+      "hln_factor": 0.9998564764972874,
+      "statistic_hln": 1.6981827540879817,
+      "p_two_sided_t": 0.0895625949663641,
+      "p_one_sided_evolved_better_t": 0.04478129748318205
+    },
+    "45": {
+      "n": 3484,
+      "lag": 168,
+      "mean_loss_difference": -0.01892953621973374,
+      "gamma_0": 0.5928800689328413,
+      "long_run_variance": 1.3477964344310633,
+      "standard_error": 0.019668583252819588,
+      "dm_unadjusted": -0.9624249991173155,
+      "hln_factor": 0.9998564764972874,
+      "statistic_hln": -0.962286868510344,
+      "p_two_sided_t": 0.3359723237175737,
+      "p_one_sided_evolved_better_t": 0.8320138381412132
+    },
+    "46": {
+      "n": 3484,
+      "lag": 168,
+      "mean_loss_difference": -0.018217487343518544,
+      "gamma_0": 0.5925844047566867,
+      "long_run_variance": 1.2527433192106165,
+      "standard_error": 0.018962341972748285,
+      "dm_unadjusted": -0.9607192703148056,
+      "hln_factor": 0.9998564764972874,
+      "statistic_hln": -0.9605813845200065,
+      "p_two_sided_t": 0.3368293700033737,
+      "p_one_sided_evolved_better_t": 0.8315853149983131
+    }
+  },
+  "provenance": {
+    "raw_data_sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "sarima_predictions_sha256": "1fe846e2808531c7564e3c99a81f18bae5af3365b07c2f5a47c4618e873cc313",
+    "analysis_script_sha256": "4ef495b56b085635e81621ad0d0ebcae02fe9f6b491ac21ea1ec2ca6c3c90299",
+    "selection_rule": "profile diversity_probe, expressed crossover; mean squared loss across all five seeds at each timestamp",
+    "selection_timing": "specified before inspecting paired loss differences",
+    "target_tolerance": 1e-08,
+    "seeds": {
+      "42": {
+        "predictions_file": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/gennas/experiments/results/ETTh2_expressed__diversity_probe__seed_42/predictions_test.csv",
+        "predictions_sha256": "2e4b189dc47e13948571919fcfb19acb1799a6b3090ce3f0d64f0b24aaf0679e",
+        "rmse_recomputed": 0.689105971381993,
+        "validation_selection_score": 0.04817989880269756,
+        "test_metrics_sha256": "7f27db0b642ac852140ce99e396f1a420124717ff033e886ed4cb1a2d76c847d"
+      },
+      "43": {
+        "predictions_file": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/gennas/experiments/results/ETTh2_expressed__diversity_probe__seed_43/predictions_test.csv",
+        "predictions_sha256": "4b5714a7f52e24df750d8c40d1f31381fdcd1c326237e03bf10035d87587978b",
+        "rmse_recomputed": 0.6843685965852344,
+        "validation_selection_score": 0.04728252189429603,
+        "test_metrics_sha256": "7e6bfdb518d801b8fa315c40d0a6d42fce2066dc8f47565a788eea99095aea11"
+      },
+      "44": {
+        "predictions_file": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/gennas/experiments/results/ETTh2_expressed__diversity_probe__seed_44/predictions_test.csv",
+        "predictions_sha256": "75cfdc16d4eb545d91da14f19f48ef134be04c5fb9c0a23a8c4752ac9c219a0f",
+        "rmse_recomputed": 0.6811393321546427,
+        "validation_selection_score": 0.04533936987521639,
+        "test_metrics_sha256": "bbc12cb0bbc32de308edafdbff8be3c71921f03029e53454539ed255a5dc0de2"
+      },
+      "45": {
+        "predictions_file": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/gennas/experiments/results/ETTh2_expressed__diversity_probe__seed_45/predictions_test.csv",
+        "predictions_sha256": "09a254d013e39dae816c4081efceb29bba1a1e96736860284a9d53b601672510",
+        "rmse_recomputed": 0.71520694574155,
+        "validation_selection_score": 0.05060353006317066,
+        "test_metrics_sha256": "0e4ea8b4ecf43e130720bdb1d2c9ee16b8bcfb544a558f39105ca54001182343"
+      },
+      "46": {
+        "predictions_file": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/gennas/experiments/results/ETTh2_expressed__diversity_probe__seed_46/predictions_test.csv",
+        "predictions_sha256": "b377e9fc4964b03b385059da9d67da2a8d6b8243f559df47bc542f31839fb083",
+        "rmse_recomputed": 0.7147089801875595,
+        "validation_selection_score": 0.04851531410946908,
+        "test_metrics_sha256": "c7cdd26d2df2c2c833449959512ce73cb7318129090d19e4458bb2c341f4de0b"
+      }
+    }
+  }
+}

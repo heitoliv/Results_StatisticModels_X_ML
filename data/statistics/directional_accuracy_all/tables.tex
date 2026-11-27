@@ -1,0 +1,75 @@
+\begin{table}[p]
+\centering
+\scriptsize
+\caption{Acurácia direcional no teste de ETTh1: 3\,483 pares consecutivos por execução}
+\label{tab:ad-etth1}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+\textbf{Modelo/condição} & \textbf{Cruzamento} & \textbf{AD média (\%)} & \textbf{DP (p.p.)} & \textbf{$n$} \\
+\midrule
+Sempre não aumentou (treino) & -- & $54,4933$ & -- & 1 \\
+Persistência & -- & $53,9477$ & -- & 1 \\
+ARIMA & -- & $52,7132$ & -- & 1 \\
+ARIMAX & -- & $51,6796$ & -- & 1 \\
+SARIMA & -- & $53,1438$ & -- & 1 \\
+SARIMAX & -- & $52,4548$ & -- & 1 \\
+MLP Standard & -- & $52,3686$ & -- & 1 \\
+MLP Minmax & -- & $51,2776$ & -- & 1 \\
+LSTM Minmax & -- & $53,5745$ & $0,4994$ & 5 \\
+GRU 512 Standard & -- & $53,2644$ & $0,6786$ & 5 \\
+LSTM histórica Standard & -- & $52,7419$ & -- & 1 \\
+LSTM histórica Minmax & -- & $53,1151$ & -- & 1 \\
+\addlinespace
+\texttt{quick\_test} & Aleatório & $53,6893$ & $0,5267$ & 5 \\
+\texttt{standard} & Aleatório & $52,8567$ & $0,2478$ & 5 \\
+\texttt{mae\_based} & Aleatório & $53,0175$ & $0,4271$ & 5 \\
+\texttt{r2\_based} & Aleatório & $52,8625$ & $0,2490$ & 5 \\
+\texttt{diversity\_probe} & Aleatório & $53,0462$ & $0,6970$ & 5 \\
+\addlinespace
+\texttt{quick\_test} & Expresso & $53,4310$ & $0,9585$ & 5 \\
+\texttt{standard} & Expresso & $52,9658$ & $0,6202$ & 5 \\
+\texttt{mae\_based} & Expresso & $53,1553$ & $0,6065$ & 5 \\
+\texttt{r2\_based} & Expresso & $52,9084$ & $0,4937$ & 5 \\
+\texttt{diversity\_probe} & Expresso & $53,2587$ & $0,4420$ & 5 \\
+\bottomrule
+\end{tabular}
+\fonte{Previsões pareadas de teste; DP amostral entre cinco sementes quando $n=5$. Para $n=1$, DP não definido.}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\caption{Acurácia direcional no teste de ETTh2: 3\,483 pares consecutivos por execução}
+\label{tab:ad-etth2}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+\textbf{Modelo/condição} & \textbf{Cruzamento} & \textbf{AD média (\%)} & \textbf{DP (p.p.)} & \textbf{$n$} \\
+\midrule
+Sempre não aumentou (treino) & -- & $68,0448$ & -- & 1 \\
+Persistência & -- & $86,7930$ & -- & 1 \\
+ARIMA & -- & $82,1131$ & -- & 1 \\
+ARIMAX & -- & $82,1131$ & -- & 1 \\
+SARIMA & -- & $83,4338$ & -- & 1 \\
+SARIMAX & -- & $83,5487$ & -- & 1 \\
+MLP Standard & -- & $74,6196$ & -- & 1 \\
+MLP Minmax & -- & $70,6288$ & -- & 1 \\
+LSTM Standard & -- & $80,4594$ & $0,2690$ & 5 \\
+GRU 512 Standard & -- & $79,5866$ & $0,7802$ & 5 \\
+LSTM histórica Standard & -- & $80,4766$ & -- & 1 \\
+LSTM histórica Minmax & -- & $82,3715$ & -- & 1 \\
+\addlinespace
+\texttt{quick\_test} & Aleatório & $82,4462$ & $1,0184$ & 5 \\
+\texttt{standard} & Aleatório & $82,8424$ & $0,5320$ & 5 \\
+\texttt{mae\_based} & Aleatório & $82,6414$ & $0,5017$ & 5 \\
+\texttt{r2\_based} & Aleatório & $82,6242$ & $0,6085$ & 5 \\
+\texttt{diversity\_probe} & Aleatório & $82,4462$ & $0,8560$ & 5 \\
+\addlinespace
+\texttt{quick\_test} & Expresso & $82,7907$ & $0,5687$ & 5 \\
+\texttt{standard} & Expresso & $82,8424$ & $0,2953$ & 5 \\
+\texttt{mae\_based} & Expresso & $82,5495$ & $0,3454$ & 5 \\
+\texttt{r2\_based} & Expresso & $82,8711$ & $0,2441$ & 5 \\
+\texttt{diversity\_probe} & Expresso & $82,6529$ & $0,3816$ & 5 \\
+\bottomrule
+\end{tabular}
+\fonte{Previsões pareadas de teste; DP amostral entre cinco sementes quando $n=5$. Para $n=1$, DP não definido.}
+\end{table}

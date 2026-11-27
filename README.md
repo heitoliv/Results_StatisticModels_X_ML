@@ -89,8 +89,13 @@ as seis variáveis diferentes de `OT` defasadas em uma
 hora; assim, a previsão para um instante não consome covariáveis do futuro.
 Todos fazem previsão recursiva de um passo à frente e atualizam o estado com o
 valor observado anterior. As ordens padrão e o limite de iterações estão em
-`src/config.py`; a análise ACF/PACF em `data/statistics/` deve orientar o seu
-ajuste final.
+`src/config.py`. As ordens históricas são fixas; os diagnósticos ACF/PACF em
+`data/statistics/` não documentam uma seleção sistemática dessas ordens.
+
+Para reproduzir a ACF/PACF complementar da primeira diferença de `OT` usando
+**somente TRAIN**, execute `python -m scripts.10_arima_order_diagnostics`. Os CSVs
+ficam em `data/statistics/order_diagnostics_train/<dataset>/`. Essa análise é
+posterior ao experimento histórico e não altera nem seleciona suas ordens.
 
 A LSTM usa automaticamente a GPU detectada pelo TensorFlow. O script habilita
 o crescimento gradual de memória (`memory growth`), para não reservar toda a
@@ -134,3 +139,27 @@ Para TEST, há também arquivos com sufixo `_test_zoom.png`, ampliando os últim
 caso deseje outra janela.
 
 Se preferir executar somente um dataset/scaler, a configuração central em `src/config.py` é o ponto único a ser adaptado.
+
+## Reavaliação corrigida da LSTM fixa
+
+O experimento histórico de `06_baseline.py` usa apenas a semente 42 por combinação e
+seus arquivos são preservados. Para repetir a LSTM com as cinco sementes 42–46 usadas
+como sementes-base pelo GENNAS, execute, após as etapas 03–05:
+
+```bash
+python -m scripts.08_lstm_five_seeds
+python -m scripts.09_plot_lstm_comparison
+```
+
+O novo script verifica que cada escalador salvo equivale a um ajuste exclusivo no
+treinamento, preserva a arquitetura e os critérios de parada de `06_baseline.py` e
+avalia ambos os escaladores em todas as cinco sementes na validação. Seleciona por
+base o menor **RMSE médio de validação na escala original de OT**, registra a escolha
+em `*_selection.json` e só então carrega o teste para avaliar as cinco redes do
+escalador escolhido. Não usa o teste para escolher o escalador.
+
+As saídas ficam em `data/baseline/lstm_five_seeds_validation_selected/`:
+`validation_individual.csv`, `test_individual.csv`, `summary.csv` (desvio padrão
+amostral), `gennas_comparison.csv`, `environment.json`, previsões, históricos e
+modelos por semente. O relatório metodológico e a fonte revisada do TCC ficam,
+respectivamente, em `RELATORIO_CORRECAO_LSTM.md` e `tcc_fonte_corrigida/`.

@@ -39,9 +39,8 @@ class Config:
     lstm_patience: int = 10
     lstm_random_seed: int = 42
 
-    # Modelos estatísticos. As ordens foram mantidas deliberadamente simples
-    # para que sirvam como baselines reproduzíveis; ajuste-as com base na ACF,
-    # PACF e nos testes salvos em data/statistics antes do experimento final.
+    # Ordens históricas fixas dos baselines; não há seleção sistemática
+    # documentada por AIC/BIC. ACF/PACF e estacionariedade são diagnósticos.
     arima_order: Tuple[int, int, int] = (1, 1, 1)
     sarima_order: Tuple[int, int, int] = (1, 1, 1)
     sarima_seasonal_order: Tuple[int, int, int, int] = (1, 0, 1, 24)

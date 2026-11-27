@@ -1,0 +1,13 @@
+{
+  "dataset": "ETTh1",
+  "scaler": "standard",
+  "units": 512,
+  "parameters": 800769,
+  "seed": 46,
+  "split": "test",
+  "predict_seconds": 0.9786184739787132,
+  "MAE": 0.571304508029914,
+  "RMSE": 0.7895822312870372,
+  "MAPE": 10674790.988150336,
+  "R2": 0.9474977669315131
+}

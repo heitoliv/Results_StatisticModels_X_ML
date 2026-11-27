@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{RMSE de teste das redes fixas e das condições evolutivas destacadas; média de cinco sementes}
+\label{tab:gru-comparacao}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+\textbf{Base} & \textbf{Perfil} & \textbf{Cruzamento} & \textbf{GRU 512} & \textbf{LSTM 64} & \textbf{GENNAS} \\
+\midrule
+ETTh1 & \texttt{standard} & Aleatório & $0{,}772382$ & $0{,}650151$ & $0{,}6381$ \\
+ETTh1 & \texttt{mae\_based} & Expresso & $0{,}772382$ & $0{,}650151$ & $0{,}635503$ \\
+ETTh2 & \texttt{standard} & Aleatório & $1{,}795775$ & $0{,}830255$ & $0{,}7284$ \\
+ETTh2 & \texttt{diversity\_probe} & Expresso & $1{,}795775$ & $0{,}830255$ & $0{,}696906$ \\
+\bottomrule
+\end{tabular}
+\fonte{Médias das cinco execuções por condição; desvios das redes fixas nas Tabelas~\ref{tab:lstm-teste-corrigida} e~\ref{tab:gru-teste}.}
+\end{table}

@@ -1,0 +1,39 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795435040.965530       3 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795435040.983879       3 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795435043.508163       3 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+GPU TensorFlow não encontrada; a LSTM será executada em CPU.
+ETTh1 minmax seed=42 validation RMSE=0.571640
+ETTh1 minmax seed=43 validation RMSE=0.564418
+ETTh1 minmax seed=44 validation RMSE=0.555800
+ETTh1 minmax seed=45 validation RMSE=0.555431
+ETTh1 minmax seed=46 validation RMSE=0.554374
+ETTh1 standard seed=42 validation RMSE=0.581771
+ETTh1 standard seed=43 validation RMSE=0.568888
+ETTh1 standard seed=44 validation RMSE=0.573729
+ETTh1 standard seed=45 validation RMSE=0.578693
+ETTh1 standard seed=46 validation RMSE=0.568313
+ETTh1: selected minmax using validation only
+ETTh1 minmax seed=42 test RMSE=0.646596
+ETTh1 minmax seed=43 test RMSE=0.663953
+ETTh1 minmax seed=44 test RMSE=0.651759
+ETTh1 minmax seed=45 test RMSE=0.632650
+ETTh1 minmax seed=46 test RMSE=0.655796
+ETTh2 minmax seed=42 validation RMSE=0.708421
+ETTh2 minmax seed=43 validation RMSE=0.674299
+ETTh2 minmax seed=44 validation RMSE=0.653646
+ETTh2 minmax seed=45 validation RMSE=0.634589
+ETTh2 minmax seed=46 validation RMSE=0.653367
+ETTh2 standard seed=42 validation RMSE=0.578061
+ETTh2 standard seed=43 validation RMSE=0.576689
+ETTh2 standard seed=44 validation RMSE=0.581211
+ETTh2 standard seed=45 validation RMSE=0.597223
+ETTh2 standard seed=46 validation RMSE=0.597048
+ETTh2: selected standard using validation only
+ETTh2 standard seed=42 test RMSE=0.901567
+ETTh2 standard seed=43 test RMSE=0.824941
+ETTh2 standard seed=44 test RMSE=0.728987
+ETTh2 standard seed=45 test RMSE=0.822753
+ETTh2 standard seed=46 test RMSE=0.873027

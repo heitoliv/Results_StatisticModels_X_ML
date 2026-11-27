@@ -1,0 +1,16 @@
+{
+  "dataset": "ETTh2",
+  "selected_scaler": "standard",
+  "selection_metric": "mean validation RMSE on original OT scale",
+  "validation_mean_rmse": {
+    "minmax": 0.6648643539071363,
+    "standard": 0.5860464179498592
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ]
+}

@@ -1,0 +1,172 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795526771.418241       4 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795526771.437887       4 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795526773.993920       4 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+/home/caipira/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-s9ol5dey because there was an issue with the default path (/home/caipira/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+GPU TensorFlow não encontrada; a LSTM será executada em CPU.
+Epoch 1/16
+96/96 - 7s - 68ms/step - loss: 0.1838 - mae: 0.3041 - val_loss: 0.0668 - val_mae: 0.2015
+Epoch 2/16
+96/96 - 6s - 63ms/step - loss: 0.0864 - mae: 0.2284 - val_loss: 0.3720 - val_mae: 0.5164
+Epoch 3/16
+96/96 - 6s - 60ms/step - loss: 0.0647 - mae: 0.1915 - val_loss: 0.0757 - val_mae: 0.2319
+Epoch 4/16
+96/96 - 6s - 64ms/step - loss: 0.0301 - mae: 0.1290 - val_loss: 0.0124 - val_mae: 0.0893
+Epoch 5/16
+96/96 - 6s - 63ms/step - loss: 0.0283 - mae: 0.1236 - val_loss: 0.0075 - val_mae: 0.0669
+Epoch 6/16
+96/96 - 6s - 60ms/step - loss: 0.0256 - mae: 0.1176 - val_loss: 0.0106 - val_mae: 0.0813
+Epoch 7/16
+96/96 - 6s - 62ms/step - loss: 0.0217 - mae: 0.1080 - val_loss: 0.0112 - val_mae: 0.0839
+Epoch 8/16
+96/96 - 6s - 61ms/step - loss: 0.0198 - mae: 0.1023 - val_loss: 0.0105 - val_mae: 0.0807
+ETTh1 seed=42 val RMSE=0.720767 epochs=8 time=48.3s
+Epoch 1/16
+96/96 - 7s - 68ms/step - loss: 0.2098 - mae: 0.3272 - val_loss: 0.0864 - val_mae: 0.2423
+Epoch 2/16
+96/96 - 6s - 59ms/step - loss: 0.0849 - mae: 0.2253 - val_loss: 0.3251 - val_mae: 0.4850
+Epoch 3/16
+96/96 - 6s - 60ms/step - loss: 0.0535 - mae: 0.1724 - val_loss: 0.0456 - val_mae: 0.1808
+Epoch 4/16
+96/96 - 6s - 59ms/step - loss: 0.0289 - mae: 0.1235 - val_loss: 0.0071 - val_mae: 0.0647
+Epoch 5/16
+96/96 - 6s - 63ms/step - loss: 0.0305 - mae: 0.1303 - val_loss: 0.0081 - val_mae: 0.0699
+Epoch 6/16
+96/96 - 6s - 61ms/step - loss: 0.0257 - mae: 0.1185 - val_loss: 0.0132 - val_mae: 0.0921
+Epoch 7/16
+96/96 - 6s - 63ms/step - loss: 0.0209 - mae: 0.1050 - val_loss: 0.0135 - val_mae: 0.0935
+ETTh1 seed=43 val RMSE=0.701491 epochs=7 time=41.5s
+Epoch 1/16
+96/96 - 7s - 69ms/step - loss: 0.1777 - mae: 0.3012 - val_loss: 0.0437 - val_mae: 0.1610
+Epoch 2/16
+96/96 - 6s - 61ms/step - loss: 0.0842 - mae: 0.2242 - val_loss: 0.3215 - val_mae: 0.4612
+Epoch 3/16
+96/96 - 6s - 64ms/step - loss: 0.0629 - mae: 0.1902 - val_loss: 0.0800 - val_mae: 0.2359
+Epoch 4/16
+96/96 - 6s - 64ms/step - loss: 0.0301 - mae: 0.1298 - val_loss: 0.0135 - val_mae: 0.0937
+Epoch 5/16
+96/96 - 6s - 65ms/step - loss: 0.0248 - mae: 0.1153 - val_loss: 0.0061 - val_mae: 0.0600
+Epoch 6/16
+96/96 - 6s - 64ms/step - loss: 0.0241 - mae: 0.1143 - val_loss: 0.0083 - val_mae: 0.0711
+Epoch 7/16
+96/96 - 6s - 58ms/step - loss: 0.0213 - mae: 0.1065 - val_loss: 0.0093 - val_mae: 0.0759
+Epoch 8/16
+96/96 - 6s - 58ms/step - loss: 0.0195 - mae: 0.1014 - val_loss: 0.0092 - val_mae: 0.0748
+ETTh1 seed=44 val RMSE=0.653756 epochs=8 time=48.3s
+Epoch 1/16
+96/96 - 6s - 63ms/step - loss: 0.1609 - mae: 0.2821 - val_loss: 0.0257 - val_mae: 0.1253
+Epoch 2/16
+96/96 - 6s - 59ms/step - loss: 0.0696 - mae: 0.2027 - val_loss: 0.2226 - val_mae: 0.3708
+Epoch 3/16
+96/96 - 5s - 55ms/step - loss: 0.0574 - mae: 0.1807 - val_loss: 0.0777 - val_mae: 0.2223
+Epoch 4/16
+96/96 - 6s - 58ms/step - loss: 0.0305 - mae: 0.1314 - val_loss: 0.0084 - val_mae: 0.0701
+Epoch 5/16
+96/96 - 6s - 58ms/step - loss: 0.0240 - mae: 0.1131 - val_loss: 0.0059 - val_mae: 0.0578
+Epoch 6/16
+96/96 - 6s - 63ms/step - loss: 0.0238 - mae: 0.1135 - val_loss: 0.0067 - val_mae: 0.0629
+Epoch 7/16
+96/96 - 6s - 63ms/step - loss: 0.0213 - mae: 0.1067 - val_loss: 0.0080 - val_mae: 0.0695
+Epoch 8/16
+96/96 - 6s - 61ms/step - loss: 0.0199 - mae: 0.1020 - val_loss: 0.0085 - val_mae: 0.0718
+ETTh1 seed=45 val RMSE=0.643529 epochs=8 time=46.0s
+Epoch 1/16
+96/96 - 6s - 66ms/step - loss: 0.2261 - mae: 0.3371 - val_loss: 0.1215 - val_mae: 0.2822
+Epoch 2/16
+96/96 - 5s - 57ms/step - loss: 0.0914 - mae: 0.2353 - val_loss: 0.3714 - val_mae: 0.5160
+Epoch 3/16
+96/96 - 6s - 61ms/step - loss: 0.0576 - mae: 0.1801 - val_loss: 0.0512 - val_mae: 0.1951
+Epoch 4/16
+96/96 - 6s - 62ms/step - loss: 0.0294 - mae: 0.1252 - val_loss: 0.0069 - val_mae: 0.0633
+Epoch 5/16
+96/96 - 6s - 59ms/step - loss: 0.0330 - mae: 0.1358 - val_loss: 0.0112 - val_mae: 0.0846
+Epoch 6/16
+96/96 - 6s - 58ms/step - loss: 0.0270 - mae: 0.1214 - val_loss: 0.0139 - val_mae: 0.0949
+Epoch 7/16
+96/96 - 6s - 60ms/step - loss: 0.0210 - mae: 0.1055 - val_loss: 0.0110 - val_mae: 0.0833
+ETTh1 seed=46 val RMSE=0.694879 epochs=7 time=40.7s
+ETTh1 seed=42 test RMSE=0.811797
+ETTh1 seed=43 test RMSE=0.756548
+ETTh1 seed=44 test RMSE=0.746652
+ETTh1 seed=45 test RMSE=0.757332
+ETTh1 seed=46 test RMSE=0.789582
+Epoch 1/16
+96/96 - 6s - 63ms/step - loss: 0.0893 - mae: 0.2284 - val_loss: 0.0268 - val_mae: 0.1261
+Epoch 2/16
+96/96 - 5s - 55ms/step - loss: 0.0484 - mae: 0.1573 - val_loss: 0.0134 - val_mae: 0.0866
+Epoch 3/16
+96/96 - 6s - 57ms/step - loss: 0.0293 - mae: 0.1239 - val_loss: 0.0225 - val_mae: 0.1289
+Epoch 4/16
+96/96 - 6s - 58ms/step - loss: 0.0242 - mae: 0.1105 - val_loss: 0.0087 - val_mae: 0.0712
+Epoch 5/16
+96/96 - 5s - 57ms/step - loss: 0.0338 - mae: 0.1162 - val_loss: 0.0151 - val_mae: 0.0971
+Epoch 6/16
+96/96 - 6s - 63ms/step - loss: 0.0285 - mae: 0.1172 - val_loss: 0.0112 - val_mae: 0.0810
+Epoch 7/16
+96/96 - 5s - 56ms/step - loss: 0.0168 - mae: 0.0894 - val_loss: 0.0103 - val_mae: 0.0795
+ETTh2 seed=42 val RMSE=1.065407 epochs=7 time=39.4s
+Epoch 1/16
+96/96 - 6s - 65ms/step - loss: 0.0979 - mae: 0.2369 - val_loss: 0.0400 - val_mae: 0.1608
+Epoch 2/16
+96/96 - 6s - 59ms/step - loss: 0.0440 - mae: 0.1482 - val_loss: 0.0146 - val_mae: 0.0907
+Epoch 3/16
+96/96 - 6s - 59ms/step - loss: 0.0290 - mae: 0.1249 - val_loss: 0.0324 - val_mae: 0.1567
+Epoch 4/16
+96/96 - 6s - 59ms/step - loss: 0.0174 - mae: 0.0943 - val_loss: 0.0081 - val_mae: 0.0689
+Epoch 5/16
+96/96 - 6s - 62ms/step - loss: 0.0300 - mae: 0.1128 - val_loss: 0.0296 - val_mae: 0.1489
+Epoch 6/16
+96/96 - 6s - 60ms/step - loss: 0.0320 - mae: 0.1237 - val_loss: 0.0086 - val_mae: 0.0710
+Epoch 7/16
+96/96 - 6s - 60ms/step - loss: 0.0134 - mae: 0.0820 - val_loss: 0.0198 - val_mae: 0.1123
+ETTh2 seed=43 val RMSE=1.028320 epochs=7 time=40.8s
+Epoch 1/16
+96/96 - 6s - 66ms/step - loss: 0.1012 - mae: 0.2471 - val_loss: 0.0252 - val_mae: 0.1291
+Epoch 2/16
+96/96 - 6s - 61ms/step - loss: 0.0310 - mae: 0.1303 - val_loss: 0.0117 - val_mae: 0.0803
+Epoch 3/16
+96/96 - 6s - 60ms/step - loss: 0.0213 - mae: 0.1068 - val_loss: 0.0152 - val_mae: 0.1032
+Epoch 4/16
+96/96 - 6s - 61ms/step - loss: 0.0390 - mae: 0.1321 - val_loss: 0.0213 - val_mae: 0.1258
+Epoch 5/16
+96/96 - 6s - 61ms/step - loss: 0.0206 - mae: 0.1039 - val_loss: 0.0163 - val_mae: 0.1018
+ETTh2 seed=44 val RMSE=1.233529 epochs=5 time=29.7s
+Epoch 1/16
+96/96 - 7s - 69ms/step - loss: 0.0856 - mae: 0.2251 - val_loss: 0.0453 - val_mae: 0.1737
+Epoch 2/16
+96/96 - 6s - 62ms/step - loss: 0.0461 - mae: 0.1524 - val_loss: 0.0156 - val_mae: 0.0935
+Epoch 3/16
+96/96 - 6s - 59ms/step - loss: 0.0266 - mae: 0.1182 - val_loss: 0.0502 - val_mae: 0.2014
+Epoch 4/16
+96/96 - 6s - 60ms/step - loss: 0.0269 - mae: 0.1127 - val_loss: 0.0082 - val_mae: 0.0670
+Epoch 5/16
+96/96 - 6s - 61ms/step - loss: 0.0467 - mae: 0.1345 - val_loss: 0.0285 - val_mae: 0.1382
+Epoch 6/16
+96/96 - 6s - 59ms/step - loss: 0.0201 - mae: 0.1040 - val_loss: 0.0106 - val_mae: 0.0812
+Epoch 7/16
+96/96 - 6s - 60ms/step - loss: 0.0190 - mae: 0.0955 - val_loss: 0.0299 - val_mae: 0.1426
+ETTh2 seed=45 val RMSE=1.035489 epochs=7 time=41.2s
+Epoch 1/16
+96/96 - 6s - 66ms/step - loss: 0.0930 - mae: 0.2314 - val_loss: 0.0480 - val_mae: 0.1769
+Epoch 2/16
+96/96 - 6s - 63ms/step - loss: 0.0514 - mae: 0.1618 - val_loss: 0.0181 - val_mae: 0.1028
+Epoch 3/16
+96/96 - 6s - 58ms/step - loss: 0.0280 - mae: 0.1213 - val_loss: 0.0669 - val_mae: 0.2356
+Epoch 4/16
+96/96 - 6s - 58ms/step - loss: 0.0251 - mae: 0.1098 - val_loss: 0.0086 - val_mae: 0.0704
+Epoch 5/16
+96/96 - 6s - 58ms/step - loss: 0.0431 - mae: 0.1281 - val_loss: 0.0298 - val_mae: 0.1455
+Epoch 6/16
+96/96 - 6s - 61ms/step - loss: 0.0220 - mae: 0.1067 - val_loss: 0.0104 - val_mae: 0.0794
+Epoch 7/16
+96/96 - 6s - 60ms/step - loss: 0.0129 - mae: 0.0801 - val_loss: 0.0116 - val_mae: 0.0876
+ETTh2 seed=46 val RMSE=1.056548 epochs=7 time=40.8s
+ETTh2 seed=42 test RMSE=1.771264
+ETTh2 seed=43 test RMSE=1.407205
+ETTh2 seed=44 test RMSE=2.257325
+ETTh2 seed=45 test RMSE=1.764970
+ETTh2 seed=46 test RMSE=1.778109
+GRU COMPLETE

@@ -1,0 +1,32 @@
+{
+  "python": "3.13.15",
+  "tensorflow": "2.21.0",
+  "numpy": "2.4.4",
+  "pandas": "2.3.3",
+  "sklearn": "1.8.0",
+  "tensorflow_gpus": [],
+  "features": [
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "target": "OT",
+  "lookback": 24,
+  "horizon": 1,
+  "lstm_units": 64,
+  "dropout": 0.2,
+  "max_epochs": 100,
+  "batch_size": 32,
+  "patience": 10,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ]
+}

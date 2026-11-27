@@ -1,0 +1,5 @@
+dataset,profile,crossover,gennas_rmse_historical_mean,gennas_source_decimal_places,lstm_scaler,lstm_rmse_mean,lstm_rmse_sample_std,rmse_reduction_percent
+ETTh1,standard,aleatorio,0.6381,4,minmax,0.6501507501182748,0.0116605897871295,1.8535316795501022
+ETTh1,mae_based,expresso,0.635503,6,minmax,0.6501507501182748,0.0116605897871295,2.252977500312059
+ETTh2,standard,aleatorio,0.7284,4,standard,0.8302549255318337,0.065678190195803,12.267909818973822
+ETTh2,diversity_probe,expresso,0.696906,6,standard,0.8302549255318337,0.065678190195803,16.061202581413745

@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "datasets": [
+    "ETTh1",
+    "ETTh2"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "test_rows": 10
+}
