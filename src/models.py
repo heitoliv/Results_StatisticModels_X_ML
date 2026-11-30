@@ -28,12 +28,16 @@ def build_lstm(lookback: int, n_features: int, units=64, dropout=0.2):
 
 
 def build_gru(lookback: int, n_features: int, units=512, dropout=0.2):
-    """Referência fixa: GRU Keras (reset_after=True), dropout externo e saída linear."""
-    model = Sequential([
+    """GRU Keras (reset_after=True), dropout externo opcional e saída linear."""
+    if not 0 <= dropout < 1:
+        raise ValueError("dropout deve estar no intervalo [0, 1)")
+    layers = [
         Input(shape=(lookback, n_features)),
         GRU(units, return_sequences=False, reset_after=True),
-        Dropout(dropout),
-        Dense(1),
-    ])
+    ]
+    if dropout:
+        layers.append(Dropout(dropout))
+    layers.append(Dense(1))
+    model = Sequential(layers)
     model.compile(optimizer="adam", loss="mse", metrics=["mae"])
     return model

@@ -1,0 +1,11 @@
+{
+  "dataset": "ETTh2",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "selection": "fixed architecture"
+}

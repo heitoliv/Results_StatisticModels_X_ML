@@ -3,3 +3,12 @@
 .codex
 .directory
 tcc_fonte_corrigida
+
+# Arquivos gerados localmente
+__pycache__/
+*.py[cod]
+data/baseline/.~lock.*#
+
+# Pacote de entrega do TCC mantido localmente, fora dos artefatos da baseline.
+/atualizacao_tcc_ambiente_gennas_20261127/
+/atualizacao_tcc_ambiente_gennas_20261127.zip

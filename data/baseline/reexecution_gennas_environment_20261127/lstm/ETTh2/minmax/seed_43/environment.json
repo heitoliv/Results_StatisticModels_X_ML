@@ -1,0 +1,56 @@
+{
+  "python": "3.13.15",
+  "executable": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/.venv/bin/python",
+  "prefix": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/.venv",
+  "tensorflow": "2.21.0",
+  "keras": "2.21.0",
+  "keras_module": "tf_keras.src.engine.base_layer",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scikit-learn": "1.9.1",
+  "os": {
+    "system": "Linux",
+    "release": "6.18.46",
+    "architecture": "x86_64"
+  },
+  "cpu_logical_count": 28,
+  "cpu_model": "Intel(R) Core(TM) i7-14700",
+  "tensorflow_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "tensorflow_build": {
+    "cpu_compiler": "clang",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.5.1",
+    "cudnn_version": "9",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": false
+  },
+  "environment": {
+    "TF_USE_LEGACY_KERAS": "1",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "TF_FORCE_GPU_ALLOW_GROWTH": "true",
+    "OMP_NUM_THREADS": "1",
+    "TF_NUM_INTRAOP_THREADS": "1",
+    "TF_NUM_INTEROP_THREADS": "1",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "LD_LIBRARY_PATH": "/nix/store/j7qx4s4mr17j1wqgvqdzj33lmrnzb387-gcc-16.2.0-lib/lib:/nix/store/wgw25d181h0qks7qsfp1bh7c5nd3f0s7-zlib-1.3.2/lib:/nix/store/7n7gym7y92i268q8p1vj69jfi27jiz3r-openmpi-5.0.11/lib:/nix/store/cvr8yyrrqnjxgd7bs6lwgra4qma7kwl9-libxcb-1.17.0/lib:/nix/store/znrm90algr0fvnnnp130am1qfg59nl1f-libx11-1.8.13/lib:/nix/store/mj9klbkhzal0vc1aazsajrydkimhc0h2-libglvnd-1.7.0/lib:/nix/store/3dkchpfn8r3ipsccl1001xhcl5smfjdx-glib-2.88.3/lib:/nix/store/dzpydzqb6j1mw7wn9y7r2kzg80h2653j-cuda-merged-12.9/lib:/nix/store/dzpydzqb6j1mw7wn9y7r2kzg80h2653j-cuda-merged-12.9/lib64:/run/opengl-driver/lib:/nix/store/wg26w5bgd7hi6d5ichn8rs72wdi0pi3y-libdbusmenu-glib-16.04.0/lib",
+    "CUDA_PATH": "/nix/store/dzpydzqb6j1mw7wn9y7r2kzg80h2653j-cuda-merged-12.9",
+    "CUDA_HOME": "/nix/store/dzpydzqb6j1mw7wn9y7r2kzg80h2653j-cuda-merged-12.9",
+    "PYTHONHASHSEED": "43"
+  },
+  "module_paths": {
+    "tensorflow": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/.venv/lib/python3.13/site-packages/tensorflow/__init__.py",
+    "tf_keras": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/.venv/lib/python3.13/site-packages/tf_keras/__init__.py",
+    "numpy": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/.venv/lib/python3.13/site-packages/numpy/__init__.py",
+    "pandas": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/.venv/lib/python3.13/site-packages/pandas/__init__.py",
+    "sklearn": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/.venv/lib/python3.13/site-packages/sklearn/__init__.py"
+  }
+}

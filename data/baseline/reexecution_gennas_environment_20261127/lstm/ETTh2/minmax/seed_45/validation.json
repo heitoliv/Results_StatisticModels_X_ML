@@ -1,0 +1,16 @@
+{
+  "model": "lstm",
+  "dataset": "ETTh2",
+  "scaler": "minmax",
+  "seed": 45,
+  "units": 64,
+  "parameters": 18497,
+  "epochs": 35,
+  "best_epoch": 25,
+  "train_seconds": 22.19927227901644,
+  "split": "validation",
+  "MAE": 0.5063043730528474,
+  "RMSE": 0.6730841658094399,
+  "MAPE": 10.393093734746259,
+  "R2": 0.9863335204178669
+}

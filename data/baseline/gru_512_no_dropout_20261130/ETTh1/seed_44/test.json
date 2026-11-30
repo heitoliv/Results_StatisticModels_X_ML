@@ -1,0 +1,16 @@
+{
+  "dataset": "ETTh1",
+  "scaler": "standard",
+  "seed": 44,
+  "units": 512,
+  "dropout": 0.0,
+  "parameters": 800769,
+  "epochs": 9,
+  "best_epoch": 6,
+  "train_seconds": 4.877206740959082,
+  "split": "test",
+  "MAE": 0.5237435886130567,
+  "RMSE": 0.7216662726373901,
+  "MAPE": 10123908.040377203,
+  "R2": 0.9561412893326184
+}

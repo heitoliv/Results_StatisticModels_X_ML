@@ -1,0 +1,123 @@
+{
+  "started_at": "2026-11-27T18:56:31.096033+00:00",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "datasets": [
+    "ETTh1",
+    "ETTh2"
+  ],
+  "models": {
+    "gru": {
+      "units": 512,
+      "dropout": 0.2,
+      "epochs": 16,
+      "batch_size": 128,
+      "patience": 3,
+      "scalers": [
+        "standard"
+      ],
+      "parameters": 800769
+    },
+    "lstm": {
+      "units": 64,
+      "dropout": 0.2,
+      "epochs": 100,
+      "batch_size": 32,
+      "patience": 10,
+      "scalers": [
+        "minmax",
+        "standard"
+      ],
+      "parameters": 18497
+    }
+  },
+  "features": [
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "lookback": 24,
+  "horizon": 1,
+  "split_ratios": [
+    0.7,
+    0.1,
+    0.2
+  ],
+  "shuffle": false,
+  "optimizer": "Adam backend defaults",
+  "loss": "mse",
+  "early_stopping_monitor": "val_loss",
+  "restore_best_weights": true,
+  "scaler_fit": "TRAIN only; historical arrays checked against raw splits",
+  "lstm_selection": "lowest mean original-scale validation RMSE over 5 seeds; selection saved before test",
+  "gru_selection": "standard fixed a priori; 512 units fixed; epoch selected by validation loss",
+  "test_access": "only after all candidate validations and persisted selection per model/dataset",
+  "timing_scope": "model.fit only; single process per fit; no MPI evolution",
+  "environment_scope": "same local GENNAS .venv, Nix flake/lock, tf_keras backend and MPI worker thread/oneDNN settings",
+  "limitations": [
+    "GENNAS manifests describe coordinator; historical worker GPU state not recorded",
+    "fixed models have no MPI search; matching software does not equal matching total computation",
+    "Keras 3 historical baselines moved to tf_keras to match GENNAS; numeric differences expected"
+  ],
+  "input_sha256": {
+    "data/ETDataset-main/ETT-small/ETTh1.csv": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "data/ETDataset-main/ETT-small/ETTh2.csv": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "data/split/ETTh1/test.csv": "1588b1e56895ad79feb9c3bbd4d4600d41ad0dc2e5358b84bd1782bd1d1c0cc5",
+    "data/split/ETTh1/train.csv": "d15362d32b57f3b65cc8e7c05aa56ed333d80cb5dcac2fc22015a2c302b25d63",
+    "data/split/ETTh1/validation.csv": "a6bf4a0b3303d1332dbde8be776c880d6eb44407e036508ab2751b53d451af88",
+    "data/split/ETTh2/test.csv": "61fd07c8bd3ea954e7871c3b7f18ec905909dbf0c0b84a07e1a7774f1a94eec3",
+    "data/split/ETTh2/train.csv": "9ecb2ac806c3881739a44b22fc2ca5abdd3a232419d2cd8399cf0f088359fd0c",
+    "data/split/ETTh2/validation.csv": "0a3babbdea414fe547c0bb96f545105c528f34699e1b20e04701d71032939e71",
+    "data/windows/minmax/ETTh1/X_test.npy": "fd30c01efda15319aee232bafe7456c0d7edda9354db674dbd8c20e5389359c9",
+    "data/windows/minmax/ETTh1/X_train.npy": "7a39c3e7b1d02a18dee956061f87a9e25ec3015dec5c68f57e63cb7c70844f6b",
+    "data/windows/minmax/ETTh1/X_validation.npy": "0c653afb1210556f03f10b7094af7483e1b4c5e70c2b6431d114bd25f9102073",
+    "data/windows/minmax/ETTh1/test_timestamps.npy": "42cd5e03c4efcb86268782255d565805b3d69c9cea2fa1ae17e61c45f48b851d",
+    "data/windows/minmax/ETTh1/train_timestamps.npy": "4e48d0398f4d687db6214f3e1430f5f9afde9984265b92393eaabc261aa247f3",
+    "data/windows/minmax/ETTh1/validation_timestamps.npy": "11c8feacf149c68766099e4e39e4094a1d953b135e22eb2e3ec3e1e07446a5a0",
+    "data/windows/minmax/ETTh1/y_test.npy": "bf4a6b1eba543d21c06727f7f69e82ffd6d322016e171b9c6bd76e752ec54b4d",
+    "data/windows/minmax/ETTh1/y_train.npy": "6c3e33e2ea2dc6eb14c80692313e5f93e1941261c138ad206fda4a06550f6076",
+    "data/windows/minmax/ETTh1/y_validation.npy": "fd121e16190cf854faf6f9146bf17cd3969b4a6c526da2119c7037d16966b17a",
+    "data/windows/minmax/ETTh2/X_test.npy": "410e1facee4b37b65712b1975f14ac8b477bf6c0e2ff67020a73d879524d3466",
+    "data/windows/minmax/ETTh2/X_train.npy": "82883297a369ff3ac1adedbe805f86ed5b574f6c7ab122d3bff8f3596ec060db",
+    "data/windows/minmax/ETTh2/X_validation.npy": "bd1d05121028426b8ad71e1c616bb938c4d88ce0bc3d240cc58dc1083d45bdf8",
+    "data/windows/minmax/ETTh2/test_timestamps.npy": "42cd5e03c4efcb86268782255d565805b3d69c9cea2fa1ae17e61c45f48b851d",
+    "data/windows/minmax/ETTh2/train_timestamps.npy": "4e48d0398f4d687db6214f3e1430f5f9afde9984265b92393eaabc261aa247f3",
+    "data/windows/minmax/ETTh2/validation_timestamps.npy": "11c8feacf149c68766099e4e39e4094a1d953b135e22eb2e3ec3e1e07446a5a0",
+    "data/windows/minmax/ETTh2/y_test.npy": "d267e6a4eda9b5f27a75b15e05a181b1d5b51aca1ad7f2c764f6d97a1b57c6be",
+    "data/windows/minmax/ETTh2/y_train.npy": "c2fc3925acee88b5c1982a0bd550050e60f62f62f6d756e3070f84ff7176ecdf",
+    "data/windows/minmax/ETTh2/y_validation.npy": "aa97092c731166dc6bcffa06d6f6f14280213664acc24cc13a65f74d6c82ef99",
+    "data/windows/standard/ETTh1/X_test.npy": "c617e034945fe15d7fe563cb097cfb719acffe1975e69186d46bceb66d81f459",
+    "data/windows/standard/ETTh1/X_train.npy": "d70a65a0d5fc3a19d75ea32a8ddd5dbd548fc8faaa648654f294ab5c6c555e26",
+    "data/windows/standard/ETTh1/X_validation.npy": "451cc7acd49174d5cb6e7230e080b62466c4939c49428faa64593ec2e47f0025",
+    "data/windows/standard/ETTh1/test_timestamps.npy": "42cd5e03c4efcb86268782255d565805b3d69c9cea2fa1ae17e61c45f48b851d",
+    "data/windows/standard/ETTh1/train_timestamps.npy": "4e48d0398f4d687db6214f3e1430f5f9afde9984265b92393eaabc261aa247f3",
+    "data/windows/standard/ETTh1/validation_timestamps.npy": "11c8feacf149c68766099e4e39e4094a1d953b135e22eb2e3ec3e1e07446a5a0",
+    "data/windows/standard/ETTh1/y_test.npy": "751389952dbf8151a161b1efd007915cce09e1790741a9b031e4542efd4d858e",
+    "data/windows/standard/ETTh1/y_train.npy": "242a7f3710d85c6a7dd28b9b032baccba50ebb0c1cc872775556594d3ee73a59",
+    "data/windows/standard/ETTh1/y_validation.npy": "76cf26b94f615f4d60d856ade7346b4f2aa154fa4a1589813a7b37806e9ff2e1",
+    "data/windows/standard/ETTh2/X_test.npy": "b775dc782da801861321ae506611ed01c80085199e2f651f0d20d174cc1f8cba",
+    "data/windows/standard/ETTh2/X_train.npy": "5e0c711abab61fc31d0700a4f45fc262db2915b8e43ab6fed19511b3236b3ceb",
+    "data/windows/standard/ETTh2/X_validation.npy": "06e7e2914f0caf807d94ad1c2fb15c893458999190ef6e86d2d57782bb394609",
+    "data/windows/standard/ETTh2/test_timestamps.npy": "42cd5e03c4efcb86268782255d565805b3d69c9cea2fa1ae17e61c45f48b851d",
+    "data/windows/standard/ETTh2/train_timestamps.npy": "4e48d0398f4d687db6214f3e1430f5f9afde9984265b92393eaabc261aa247f3",
+    "data/windows/standard/ETTh2/validation_timestamps.npy": "11c8feacf149c68766099e4e39e4094a1d953b135e22eb2e3ec3e1e07446a5a0",
+    "data/windows/standard/ETTh2/y_test.npy": "5175f2fd57bbab6e50270a7ff477c51a26a9f0fbb6c6e246ad3b568380cb72b3",
+    "data/windows/standard/ETTh2/y_train.npy": "c3fe09839f5ca19eaa6ac587325cadd97a3be192d9ef04243fc3f445bc0de535",
+    "data/windows/standard/ETTh2/y_validation.npy": "b4446088dd64ad706d09eb6bfd0e82816da828f9ca606458af9da96a79c099c0",
+    "scripts/13_reexecute_gennas_environment.py": "5a3b527db189ede4cdc3a1f5670c6387210c7a7d02c8fa33c9d5f889b81ff474",
+    "scripts/reexecute_gennas_environment.sh": "6b1d24d2ea8b4e2be5bae948435f7051bc0f83c0eb36e428b7ff91e9c6cfc182",
+    "src/config.py": "a218846402d7d4f3199db996d18980778c81976148ce320ef444feb81686fe6b",
+    "src/metrics.py": "c2ea766781a32f9f0c721b8d53faf5bcca2fee0544c41ec2e604470ca178979b",
+    "src/models.py": "c16310ecf69c769a8a6b627ea0cc7b9a741a5aca9dccb2fb4f87f01e977e8977",
+    "src/preprocessing.py": "74791b64fade12d5970bee5776831566efff7245bf3b023146b50e81d39f3ba1"
+  }
+}

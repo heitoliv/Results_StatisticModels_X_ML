@@ -1,0 +1,17 @@
+{
+  "dataset": "ETTh1",
+  "selected_scaler": "minmax",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "selection_metric": "mean validation RMSE on original OT scale",
+  "validation_mean_rmse": {
+    "minmax": 0.5603899991882778,
+    "standard": 0.5730066424348872
+  },
+  "selected_at": "2026-11-27T19:02:45.993931+00:00"
+}

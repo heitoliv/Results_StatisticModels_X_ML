@@ -1,0 +1,16 @@
+{
+  "dataset": "ETTh2",
+  "selected_scaler": "standard",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "selection_metric": "fixed standard",
+  "validation_mean_rmse": {
+    "standard": 0.9701964193166196
+  },
+  "selected_at": "2026-11-27T18:58:02.697345+00:00"
+}

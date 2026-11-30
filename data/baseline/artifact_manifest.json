@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "path_base": "data/baseline",
+  "description": "Índice dos artefatos; padrões glob relativos ao diretório de cada experimento.",
+  "experiments": [
+    {
+      "id": "baseline_original",
+      "directory": ".",
+      "artifacts": {
+        "metrics": ["baseline_all_results.csv", "preprocessing_comparison_test.csv", "statistical_models_comparison_test.csv", "raw/ETTh*/baseline_results.csv", "minmax/ETTh*/baseline_results.csv", "standard/ETTh*/baseline_results.csv"],
+        "predictions": ["baseline_all_predictions.csv", "raw/ETTh*/*_predictions.csv", "minmax/ETTh*/*_predictions.csv", "standard/ETTh*/*_predictions.csv"],
+        "models": ["minmax/ETTh*/*_model.keras", "minmax/ETTh*/*_model.pkl", "standard/ETTh*/*_model.keras", "standard/ETTh*/*_model.pkl"],
+        "histories": ["minmax/ETTh*/*_training_history.csv", "standard/ETTh*/*_training_history.csv"],
+        "figures": ["plots/**/*.png"],
+        "logs": ["gru_run.log"]
+      }
+    },
+    {
+      "id": "gru_512_five_seeds",
+      "directory": "gru_512_five_seeds",
+      "artifacts": {
+        "manifests": ["protocol.json", "complete.json"],
+        "metrics": ["summary.csv", "comparison.csv", "comparison_all_conditions.csv", "test_individual.csv", "validation_individual.csv", "ETTh*/seed_*/test.json", "ETTh*/seed_*/validation.json"],
+        "predictions": ["ETTh*/seed_*/*_predictions.csv"],
+        "models": ["ETTh*/seed_*/model.keras"],
+        "histories": ["ETTh*/seed_*/history.csv"],
+        "reports": ["README.md", "final_table.tex"]
+      }
+    },
+    {
+      "id": "lstm_five_seeds_validation_selected",
+      "directory": "lstm_five_seeds_validation_selected",
+      "artifacts": {
+        "manifests": ["ETTh*_selection.json", "historical_sha256.txt"],
+        "configuration": ["environment.json"],
+        "metrics": ["summary.csv", "gennas_comparison.csv", "*individual.csv"],
+        "predictions": ["ETTh*/*/seed_*/*_predictions.csv"],
+        "models": ["ETTh*/*/seed_*/model.keras"],
+        "histories": ["ETTh*/*/seed_*/history.csv"],
+        "logs": ["run.log"]
+      }
+    },
+    {
+      "id": "reexecution_gennas_environment_20261127",
+      "directory": "reexecution_gennas_environment_20261127",
+      "artifacts": {
+        "manifests": ["protocol.json", "complete.json", "independent_audit.json", "reference_environment_audit.json", "*/ETTh*_selection.json"],
+        "configuration": ["environment.json", "flake.nix", "flake.lock", "pyproject.toml", "uv.lock", "installed_packages.txt", "gpu_hardware.csv", "**/seed_*/environment.json", "**/seed_*/model_config.json"],
+        "metrics": ["summary.csv", "previous_comparison.csv", "test_individual.csv", "validation_individual.csv", "**/seed_*/test.json", "**/seed_*/validation.json"],
+        "predictions": ["**/seed_*/*_predictions.csv"],
+        "models": ["**/seed_*/model.keras"],
+        "histories": ["**/seed_*/history.csv"],
+        "logs": ["run.log"],
+        "reports": ["README.md"]
+      }
+    },
+    {
+      "id": "gru_512_no_dropout_20261130",
+      "directory": "gru_512_no_dropout_20261130",
+      "artifacts": {
+        "manifests": ["protocol.json", "complete.json", "reference_environment_audit.json", "ETTh*_validation_complete.json"],
+        "configuration": ["environment.json", "ETTh*/seed_*/environment.json", "ETTh*/seed_*/model_config.json"],
+        "metrics": ["summary.csv", "seed_comparison.csv", "test_individual.csv", "validation_individual.csv", "ETTh*/seed_*/test.json", "ETTh*/seed_*/validation.json"],
+        "predictions": ["ETTh*/seed_*/*_predictions.csv"],
+        "models": ["ETTh*/seed_*/model.keras"],
+        "histories": ["ETTh*/seed_*/history.csv"],
+        "reports": ["README.md"]
+      }
+    }
+  ]
+}

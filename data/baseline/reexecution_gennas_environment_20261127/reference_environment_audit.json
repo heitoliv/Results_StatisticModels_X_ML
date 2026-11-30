@@ -1,0 +1,1402 @@
+[
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_42/manifest.json",
+    "sha256": "b15aaf8c30e532d7217c56b58090cb1fdcc13335039997c1bdfddcf7ab99611b",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_43/manifest.json",
+    "sha256": "8f9d6f36a4734cc29e2250d10ad7863fa2a21418e41f233ab38cece0aa3bc032",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_44/manifest.json",
+    "sha256": "621be45bc70670278b0ccf9a4c421dc02e32570efd96041fc1c0ec198ef6dff6",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_45/manifest.json",
+    "sha256": "a654efaad748dcdb1dcc991c0ede25435f13782c8bcabb4bab068b0f24ecff8c",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_46/manifest.json",
+    "sha256": "81879ca064e120a99685ad659974dbc172594a9ddc076dcef18de55d26c230a5",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_42/manifest.json",
+    "sha256": "f0ce9cb044f5fce54da4b2f379d2bc4f40ee0d73c1662125cb7a21d726fc77ce",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_43/manifest.json",
+    "sha256": "1fb5d8074601de4d0a2859e2e29ef30317e896880168e420b15cb6ef22a48675",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_44/manifest.json",
+    "sha256": "dd1cefde8c389cf4efa280b4780ead6c0e795dc9deccb3cfede044048d56fe73",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_45/manifest.json",
+    "sha256": "c816f6af944903bf3a9f2210849c0bd875ce4e103e82b1f81e0a529476712e41",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_46/manifest.json",
+    "sha256": "46dc0d0ced808265b48aeabcf25ea9539826241295acb80696a4297376aa9144",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_42/manifest.json",
+    "sha256": "28a422cb05f40612cca2ec8ba263cd69b84d9c03ea9ef1739f43eef1ff92f676",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_43/manifest.json",
+    "sha256": "f29e0cd0893a0586267d645acaadc14b82307e45906bc4fe49dd3af39a0227dd",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_44/manifest.json",
+    "sha256": "97e5bb5de5c60ebe8fb028e498c501f1f41ede298c7cf8b7d44e5aabcd47a7bc",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_45/manifest.json",
+    "sha256": "29cef2fe7f814bc61028d4690675031a932a83cf47ea799d28d327333020857c",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_46/manifest.json",
+    "sha256": "24b8e46b1c26afe57a59283ba2370c0f9fd3c50c0daf479aa108e1344c7c4c54",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_42/manifest.json",
+    "sha256": "e5790e0e881d4e82726659009a9d900f1ed5a746c228d3a3eaaddf211e6a3a31",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_43/manifest.json",
+    "sha256": "31826118d6b8eed860f11af12d2c49bd919f6f62e417e050ffb27e1213e240cb",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_44/manifest.json",
+    "sha256": "0f4ce1a05b5781926970fb0f3ea32972234b6cdf723643f0f40eae0a82c144e1",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_45/manifest.json",
+    "sha256": "16d398c4c1c0c5c6e917294cdab6e05b40eaf9df9fbc713c95c35295620b9511",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_46/manifest.json",
+    "sha256": "1931e04d1fac54d399d21a23e328f27235d548fd0ca1046345caefb4d5be9087",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_42/manifest.json",
+    "sha256": "691f0f962c65ede2a93671286eee71761b380ba6e05d2322b02c0d5a60765eec",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_43/manifest.json",
+    "sha256": "d9484db18838f005200b465e72075e65c74f33de51c8249bd00f6ecfa6e8e496",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_44/manifest.json",
+    "sha256": "def85aac537f502a516e03afd1acbe3f2ac0a543c73ef65891b56d68ca2019c0",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_45/manifest.json",
+    "sha256": "08597da8ed31fb3b84a4316c334b15cddbc06cad2b6c3393df27a2da431a244e",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_46/manifest.json",
+    "sha256": "2de7b2c8188cbdbdb55a3dffae951737fed7d3ab53721a7447db8c938b0be1fd",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_42/manifest.json",
+    "sha256": "097a190b11d3f9452672d8d153b382b0a7d8c422c254b60302d78c4a2db28db1",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_43/manifest.json",
+    "sha256": "d1f364fd8ed6bb880d444f75639f0f4ffbe992157ca876338196405127751cbc",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_44/manifest.json",
+    "sha256": "c48754e9e08dac34b5f8fc9435a32783aa44dd7581cff651765863a227cb3678",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_45/manifest.json",
+    "sha256": "33ff1085ee0daef587a71a17283b5442704cf3b410783951ee9cb22f4913f289",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_46/manifest.json",
+    "sha256": "9e26f2bb6c7d86a6882bd1a38b44808b17acf45fb5770360e4b785d7d69dd680",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_42/manifest.json",
+    "sha256": "63c8b35c36e658e5e270e789126497afa6aab3bf1988da0a6206b477138fade2",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_43/manifest.json",
+    "sha256": "77423be7766810aa5eb0572779779bf53726e909bb3a53a8cf054d26e7060f28",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_44/manifest.json",
+    "sha256": "17f4cbba7210cd522d8a8e28ffa15e28ab01ce572c351ebc978f8032d18f2f88",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_45/manifest.json",
+    "sha256": "cf723d021505a01db21bcf19dc8d2d46837bee41aca9940815f8b8ec7e1c4c67",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_46/manifest.json",
+    "sha256": "4ea6fa53763738e3194f451ecd427ec481488409e70877409b8cd7da9a8cd9f7",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_42/manifest.json",
+    "sha256": "7a147676b850f5ffc9e9f33b71db5a07e898ce5ee8ddfe70fe6eb775194a4055",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_43/manifest.json",
+    "sha256": "5fd768444b7a2f36696936fd7957312656b138eaa4ebee3a1b40eb45e6c0fe98",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_44/manifest.json",
+    "sha256": "b46f3b6f48e8aef2cf44a75c1c3de68b0f39ab67d58c433df90a6a17d18e6d1f",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_45/manifest.json",
+    "sha256": "99dd2561627461eaeefadbd6b2c5245f1231fb873bf09b6c31c95c560d2fa116",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_46/manifest.json",
+    "sha256": "a7f6eab58998ae83393208c8f8c527f98b82b59535350e4bb37016ce6c731411",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_42/manifest.json",
+    "sha256": "b4d80971a71ee557579639bea0c72d8974d81b00ce8a99b59f8984710c512982",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_43/manifest.json",
+    "sha256": "8e298c6a241fcb5349621cbc7eadaca95bd9574a17da1971f2a052037f1f9b05",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_44/manifest.json",
+    "sha256": "e40bf7e6ae417b13d2ffc9798a79df1fc599ea1a3d780915cbb731d41d716280",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_45/manifest.json",
+    "sha256": "3d6fdac2134f4a00c491e9565be65bffd59ef82c1e985f5c215b1828844cc44b",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_46/manifest.json",
+    "sha256": "7a46319784387028f5398f957868cc60f1b0807d75f079dc4a39e8408bda0381",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_42/manifest.json",
+    "sha256": "ab79e0b966cc847765539acf2dfc2a64fdf15e08324b90cf10cc9264036e9d6e",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_43/manifest.json",
+    "sha256": "a630918985cd9ccfd71e1ef7c09a9c0be554dbd50dafb308f1f99da7e87d0481",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_44/manifest.json",
+    "sha256": "a2fb90d4122c74dee471337fb6314569707bacd149e4423d387e2dfb604471d7",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_45/manifest.json",
+    "sha256": "b351a9c3e23ff5fb83f92029d893235b92b865c5f64a3393c3c8cbacf2abf705",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh1_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_46/manifest.json",
+    "sha256": "0fc19778e8862ed2458a1c100e2eef01a82c50e8245aad47fff8f9dedff23328",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_42/manifest.json",
+    "sha256": "8140254f4a394149aba0e1792c01b7a14b2509f3844b6ddedd00f5d7af8f09e3",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_43/manifest.json",
+    "sha256": "25089e7a99f0c60a043122d22da9f078b0dd85d5535737ef29672e2a6138216e",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_44/manifest.json",
+    "sha256": "aa8182d4119b0e79466d125080a64413e914698e349bcb440688efb6b24a9943",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_45/manifest.json",
+    "sha256": "966195f3f4686876f176ad4abe48a7b09fa06013483eab705923088212112b27",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_46/manifest.json",
+    "sha256": "6c945dd78eb65b3933d6037dad39669ae5e7b361a88f86cf0fdd9bef6ec5259b",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_42/manifest.json",
+    "sha256": "e58d9dfc6f43e8e048f91d37ae0b37632b187443892c5ade84120b91812b9f83",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_43/manifest.json",
+    "sha256": "871b6a818cfe949e37672282f708bfc7ffa4c2d3d0b83d7d2020e6dfb50f49b6",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_44/manifest.json",
+    "sha256": "e77b6f3d5ccfada6c12b3d71ed78e1d4db35767874c3ec09b6ea6d7247ba3093",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_45/manifest.json",
+    "sha256": "dd8deb5fd7467a29acf41025f007294324a5ed3b0dc1ffa64dd08b396e01234a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_46/manifest.json",
+    "sha256": "983272be2cd55bf80aec08a9dea669a1660ffa7640221f776c9b63446d57beaa",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_42/manifest.json",
+    "sha256": "2a692f70dee37107b3754a6613352a6a66e7141a3a23df5b7b942c3bbb1315b4",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_43/manifest.json",
+    "sha256": "0808a2f8fd6ece7a006968733cf2414e740b644918cc05ceb9abed8110a94a00",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_44/manifest.json",
+    "sha256": "514c3e5d67ada4a95fd1cd496eea6a3af8afeb420fa4f7b7b15b1e61476c4a8d",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_45/manifest.json",
+    "sha256": "a261f14b585d4b3f0a25431aec2d50a40ceaf2ff0fcc76117e8f711242b65c29",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_46/manifest.json",
+    "sha256": "5738b51cbbd1a1c1b3c5cad4ec7b3557a868639fad138aeab78137aed40bc05a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_42/manifest.json",
+    "sha256": "53cd04c31e5e9d94a8150e132e90f420f661046e5571a17d6037948cff052d5c",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_43/manifest.json",
+    "sha256": "b9a613431af2e9613a259b61448087111b1b9afe2c26cb8f3257c00d4d3986c8",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_44/manifest.json",
+    "sha256": "0acd246d7fb2579575463a609b08f59942033a3e4b91cc52f6aa66ecc42c2642",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_45/manifest.json",
+    "sha256": "7b50afa9fe101c0df6d16c1a532c02f6f177627b589c538bd8482085831bd2de",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_46/manifest.json",
+    "sha256": "ae1cafd2e6ba2f20a2cb6feece3bd8507c0c63fb4abd217afa24771b07b79b2d",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_42/manifest.json",
+    "sha256": "c92b04e8ec3af3e48b72fd2e9b5aa00b0da3b3cbb6b9c3ff87123140a3e75feb",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_43/manifest.json",
+    "sha256": "68a14e0c9c7d7c8f76be5ca5a514077babb7b9846f14a25c0cb87c9c19f11f23",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_44/manifest.json",
+    "sha256": "3e3145accfc4ce2847c4ec2ebe53c1a99548f90de677c81fa215b539e41953ec",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_45/manifest.json",
+    "sha256": "024099eaf31baded5c4fdf90970cebc30bd32b47deb0f42b49b622f2bd929b1a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_expressed_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_46/manifest.json",
+    "sha256": "c799b8bd2191675c0eb753c214a316ae384077a1c47615ac9ec227fdaf4595ce",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_42/manifest.json",
+    "sha256": "f095bb580fe6f6a87b9afa2cb16e7a661fb879ed2839da2999c8d8ea77201eda",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_43/manifest.json",
+    "sha256": "06e0253126e510a08ca74a2272f6da87dc64384ae7fb76c3b4425bf5a4e06c34",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_44/manifest.json",
+    "sha256": "66ea972824b7624e177f495d6449a57d3ab69de2847c46f2d79ffc92bb4606d4",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_45/manifest.json",
+    "sha256": "bae568249a938d66d47e706d0dc5445e070232901fbd36b6981a68b6e948baff",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__diversity_probe__seed_46/manifest.json",
+    "sha256": "27b6f7536abbcb4de10be24cc5fc5b21e7f6bdb9153004c55278a3f12e7deb32",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_42/manifest.json",
+    "sha256": "86777aee4cb8531b65cfefb716bd4ab9e9562d2021c2e67f3684ba299ceaf71a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_43/manifest.json",
+    "sha256": "5d6c48fe50a92af95e286c32c85f218053c504851d0c0f8c06f814b18decb37a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_44/manifest.json",
+    "sha256": "50f23b25b6bd8049411b976ac929b7084f8bd1c789c43a474594747b48850788",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_45/manifest.json",
+    "sha256": "7ca30d5c0019a9d0c5819f1ce41271ae1dc1b8ab73444b9111f08d52d4ebc27d",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__mae_based__seed_46/manifest.json",
+    "sha256": "2266458f51d1bfddf9f0bbf77ca5e829b94003a6f7ce2d9a16cfb762d5e3caf6",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_42/manifest.json",
+    "sha256": "2610ced1b8d314656a59362e9a8a1d003a9684064f909c382d85203e837735c4",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_43/manifest.json",
+    "sha256": "8df8345fc835e9701cb71bf3726f52a4874a7b9a10f2c2f3e21d438a9ef4ff5a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_44/manifest.json",
+    "sha256": "9dc067637446cabca2b22dfff641c384b90290bfed2f827b3a814c76eeacebd0",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_45/manifest.json",
+    "sha256": "03b693d90410a9905306a548c2e5080410773402055038e156c701e74ad56e9a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__quick_test__seed_46/manifest.json",
+    "sha256": "998d958c4a9d5e96991f949818074a25228f2b0c85a1a6f2e863fd29afe2e7d9",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_42/manifest.json",
+    "sha256": "910c9987de5072cc143707069f9502f63e736837caa19f2256342e86fbffaca9",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_43/manifest.json",
+    "sha256": "4c75e322d21b0dd7dece658549064b10818aecdeaece24799723b9e3e17fbd01",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_44/manifest.json",
+    "sha256": "2f5d2a678a1a031e0a55bd88c68e2668ca60fd8203b0021266a89b5ef90485c4",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_45/manifest.json",
+    "sha256": "40a9cf8040bc4720b51051eef900ad0d17a23495eb781816d61a288d5c247883",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__r2_based__seed_46/manifest.json",
+    "sha256": "1372f07f064c37a5a23ee94f469b034ac030f1fc1f340f07782f836c313af17c",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_42/manifest.json",
+    "sha256": "5213b7909ed3c5ae1620a55d818b93df5e6b41083c1dd19d0638bfead5b320dc",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_43/manifest.json",
+    "sha256": "c581be90a663b2987b50e5182ed1af51b0eecba63c8e5cbbb8fb3125429f6958",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_44/manifest.json",
+    "sha256": "e6adf0ef9a9b001483e671089079821bdb338c9fdb7fb3a374bf268d4005630a",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_45/manifest.json",
+    "sha256": "9678ce2c3e64867ad09bf12459d7e248f33ffb5b523cdcc90b87a724d8c0591e",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  },
+  {
+    "path": "/home/caipira/GENNAS+MANGUE/Mangue_gENNAS_Backup/entrega_tcc/projeto_atualizado/dados/evidencias_buscas/ETTh2_repro_4bfbc6e12e6c_20261125T193256Z__standard__seed_46/manifest.json",
+    "sha256": "70f6b986ecfbc8a07c30622d76df8a0c0809579eb380493622d368e6385f66b7",
+    "expected_versions": {
+      "tensorflow": "2.21.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "keras": "2.21.0",
+      "python": "3.13.15"
+    },
+    "scope": "coordinator_only",
+    "mpi_size": 8
+  }
+]

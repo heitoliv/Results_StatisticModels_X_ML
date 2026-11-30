@@ -1,0 +1,2 @@
+name, uuid, driver_version, memory.total [MiB], compute_cap
+NVIDIA RTX 2000 Ada Generation, GPU-42f0aba7-c208-7080-7075-3b9666f93933, 595.71.05, 16380 MiB, 8.9

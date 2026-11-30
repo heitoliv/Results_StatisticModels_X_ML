@@ -1,0 +1,16 @@
+{
+  "model": "gru",
+  "dataset": "ETTh2",
+  "scaler": "standard",
+  "seed": 42,
+  "units": 512,
+  "parameters": 800769,
+  "epochs": 9,
+  "best_epoch": 6,
+  "train_seconds": 5.319299263996072,
+  "split": "test",
+  "MAE": 1.832472385346497,
+  "RMSE": 2.1703415289831898,
+  "MAPE": 10.170681534533763,
+  "R2": 0.9588320983223722
+}
